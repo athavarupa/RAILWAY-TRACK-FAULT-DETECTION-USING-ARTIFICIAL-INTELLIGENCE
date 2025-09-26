@@ -1,0 +1,2 @@
+# RAILWAY-TRACK-FAULT-DETECTION-USING-ARTIFICIAL-INTELLIGENCE
+ Railway infrastructure is highly vulnerable to faults such as track cracks, misalignments, signal failures, and rolling stock defects, which can lead to accidents, delays, and high maintenance costs.Traditional fault detection methods rely heavily on manual making them time-consuming, error-prone, and ineffective in real-time fault identification.
